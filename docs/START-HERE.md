@@ -63,10 +63,10 @@ Or use VS Code's Source Control panel (the branching icon on the left): Stage �
 
 ## Step 5 — What to do next, in order
 
-1. **You review and correct this draft.** The repo is published (public) on GitHub and GitLab; sending anything to Zoom is still a separate step, on your word.
+1. **You review and correct this draft.** The repo is published (public) on GitHub and GitLab. Update Dec 10, 2026: the proof was sent to Zoom (access@zoom.us); follow-up or sharing with other stakeholders is on your word.
 2. **Verify the numbers** at Statistics Canada before any public use — `src/coverage.py` flags them on purpose. Update Nov 5, 2026: the Brampton mother-tongue figure (141,005, 23.7%) and the Canada-wide 942,000 speakers are now verified; the Brampton 189,235 / 29.1% "could speak" figure is still unverified — do not use it publicly.
-3. **Send the argument to Zoom (access@zoom.us) with this proof attached, on your word.** The repo is Public on GitHub and GitLab. The Nov 3 email already asked for Punjabi in automated and translated captions, and a Nov 6 follow-up asked for live-chat translation; this proof would strengthen the captions ask, not replace either email.
-4. **Only then** publish the repo and/or send anything.
+3. **Sent to Zoom on Dec 10, 2026 (access@zoom.us), with links to the GitHub and GitLab copies.** The Nov 3 email already asked for Punjabi in automated and translated captions, and a Nov 6 follow-up asked for live-chat translation; this proof strengthens the captions ask, it does not replace either email.
+4. **Next, on your word:** follow up with Zoom, or share the proof with other stakeholders and executives.
 
 ## If you get stuck
 
