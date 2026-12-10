@@ -1,11 +1,13 @@
 # Start Here — GitHub + Visual Studio Code
 
+**Update Dec 10, 2026:** this guide is the setup record — the repo now exists, public on GitHub and GitLab. The steps below are how it was built; Step 5 is the current state.
+
 How to take this starter project from this folder to GitHub, in VS Code, step by step. No step here publishes anything or contacts Zoom. Publishing the repo and sending anything to Zoom are separate steps, on Jazz's word.
 
 ## What you already have
 
 - This folder: `punjabi-captions-formal-proof-project/` — README, `src/proof.py`, `src/coverage.py`, `docs/FORMAL-MODEL.md`, this file.
-- GitHub: your account is connected to Muse (OAuth done Nov 1, 2026). Repositories were **not** selected yet — you choose them.
+- GitHub: the repo `CanLearnUniversal` is created and public under `jessicaghag2-lab`, and imported to GitLab at https://gitlab.com/jessicaghag2/CanLearnUniversal (Dec 9, 2026).
 - VS Code: free, from https://code.visualstudio.com — install it if it is not on your computer yet.
 
 ## Step 1 — Open it in VS Code (2 minutes)
@@ -61,9 +63,9 @@ Or use VS Code's Source Control panel (the branching icon on the left): Stage �
 
 ## Step 5 — What to do next, in order
 
-1. **You review and correct this draft.** Nothing here is published yet.
+1. **You review and correct this draft.** The repo is published (public) on GitHub and GitLab; sending anything to Zoom is still a separate step, on your word.
 2. **Verify the numbers** at Statistics Canada before any public use — `src/coverage.py` flags them on purpose. Update Nov 5, 2026: the Brampton mother-tongue figure (141,005, 23.7%) and the Canada-wide 942,000 speakers are now verified; the Brampton 189,235 / 29.1% "could speak" figure is still unverified — do not use it publicly.
-3. **Decide Public or Private**, and whether to send the argument to Zoom (access@zoom.us) with this proof attached. The Nov 3 email already asked for Punjabi in automated and translated captions; this proof would strengthen it, not replace it.
+3. **Send the argument to Zoom (access@zoom.us) with this proof attached, on your word.** The repo is Public on GitHub and GitLab. The Nov 3 email already asked for Punjabi in automated and translated captions, and a Nov 6 follow-up asked for live-chat translation; this proof would strengthen the captions ask, not replace either email.
 4. **Only then** publish the repo and/or send anything.
 
 ## If you get stuck

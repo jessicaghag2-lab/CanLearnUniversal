@@ -39,7 +39,7 @@ Claim to bust: "Captions in other languages are enough for procedural fairness."
 
 Falsifying row: **¬I ∧ ¬J**
 
-A Punjabi-speaking participant, no Punjabi captions, and an unfair process — unfair *because* there were no Punjabi captions. One such row is enough to bust the claim. Zoom's translated-captions page (updated Nov 3, 2026) does not list Punjabi, while listing Hindi, Bengali, Tamil, Telugu, and many others. That participant is the row, in real life.
+A Punjabi-speaking participant, no Punjabi captions, and an unfair process — unfair *because* there were no Punjabi captions. One such row is enough to bust the claim. Zoom's translated-captions page (updated Dec 10, 2026) does not list Punjabi, while listing Hindi, Bengali, Tamil, Telugu, and many others. That participant is the row, in real life.
 
 ## Practicability — the three conditions
 

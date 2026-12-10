@@ -39,7 +39,7 @@ The claim "captions in other languages are enough" is busted by one row:
 
 **¬I ∧ ¬J** — a Punjabi-speaking participant, no Punjabi captions, and an unfair process, *because* there were no Punjabi captions.
 
-One such row is enough. It is not a hypothetical: Zoom's own translated-captions page, updated November 3, 2026, does not list Punjabi, while it lists Hindi, Bengali, Tamil, Telugu, and many others. A participant who speaks Punjabi and not those languages is the falsifying row, in real life.
+One such row is enough. It is not a hypothetical: Zoom's own translated-captions page, updated December 10, 2026, does not list Punjabi, while it lists Hindi, Bengali, Tamil, Telugu, and many others. A participant who speaks Punjabi and not those languages is the falsifying row, in real life.
 
 ## Practicability — why "it can't be done" fails
 
@@ -65,6 +65,10 @@ It helps advocate for the greater Punjabi community, wherever they may be. To em
 A language is not only a way of speaking. It is a way of belonging. When a Punjabi speaker can follow a meeting, a class, a hearing, or a family call in their own language, they are not only included. They are empowered — and a community that is empowered, wherever its people are, can move forward together, from what was, toward what can be.
 
 It ties into our mental health advocacy passions and hobbies, too. Being heard in your own language — being understood, not talked past — is mental health. It is what "be someone's owl" means in practice: the lookout who makes sure nobody is left out of the conversation because of the language they speak.
+
+## A second, related ask — live-chat translation
+
+Separately from captions, a follow-up sent to Zoom on Nov 6, 2026 asked for Punjabi typed or spoken in live chat to be auto-translated to English when sent, and ideally the reverse as well. That ask is not part of this proof; it is recorded here so the two requests are not confused.
 
 ## What this project is, and is not
 
