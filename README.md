@@ -39,7 +39,7 @@ The claim "captions in other languages are enough" is busted by one row:
 
 **¬I ∧ ¬J** — a Punjabi-speaking participant, no Punjabi captions, and an unfair process, *because* there were no Punjabi captions.
 
-One such row is enough. It is not a hypothetical: Zoom's own translated-captions page, updated December 10, 2026, does not list Punjabi, while it lists Hindi, Bengali, Tamil, Telugu, and many others. A participant who speaks Punjabi and not those languages is the falsifying row, in real life.
+One such row is enough. It is not a hypothetical: Zoom's own translated-captions page, updated December 10, 2026, does not list Punjabi, while it lists Hindi, Tamil, and Telugu, with Bengali supported only in a limited way, and many others. A participant who speaks Punjabi and not those languages is the falsifying row, in real life.
 
 ## Practicability — why "it can't be done" fails
 
@@ -50,6 +50,22 @@ Practicability is proved, not asserted, by three facts:
 3. **The test is the same test.** A proof that is testable, workable, learnable, and improvable is the procedure by which fear is removed (corpus §27–§28). Caption accuracy can be tested, measured, and improved in Punjabi exactly as it is tested, measured, and improved in every other language Zoom already supports.
 
 A claim that it is impracticable would have to show which of those three fails. None of them does on the evidence available.
+
+## The numbers: Punjabi is larger than every language Zoom already includes
+
+Zoom's own pages, checked December 10, 2026, list Hindi, Tamil, and Telugu as fully supported for translated captions, with Bengali supported only in a limited way — and Punjabi appears nowhere. The same is true for automated captions: Bengali, Hindi, Tamil, and Telugu are listed; Punjabi is not. (Zoom Support, "Viewing captions in another language," updated December 10, 2026; "Enabling or disabling automated captions," updated November 21, 2026.)
+
+Against that, the 2021 Census shows Punjabi is larger than each of those languages on every measure where a count exists:
+
+**Brampton** (City of Brampton Census Bulletin #3, 2021 Census) — mother tongue: Punjabi 141,005, Hindi 19,645, Tamil 14,030. Spoken most often at home: Punjabi 114,145, Hindi 13,560, Tamil 10,790.
+
+**Canada** (Statistics Canada, 2021 Census) — can speak the language: Punjabi 942,170, Hindi 761,425, Tamil 237,890, Bengali 120,605, Telugu 54,685. Spoken predominantly at home: Punjabi 520,390, Hindi about 92,000.
+
+**Ontario and Canada, mother tongue** (Statistics Canada Table 98-10-0180-01, as reproduced by Community Accounts for Ontario and ToDoCanada for Canada — not read directly at Statistics Canada): Ontario single responses — Punjabi 260,080, Tamil 126,640, Hindi 87,030, Bengali 54,990, Telugu 20,720. Canada single responses — Punjabi 666,585, Tamil 152,850, Hindi 152,820, Bengali 87,580, Telugu 30,045.
+
+There is no region and no measure in the data found where any included language exceeds Punjabi.
+
+Note: the often-quoted Brampton figure of 189,235 people (29.1%) who could speak Punjabi could not be verified at Statistics Canada and is not used here.
 
 ## Quality and procedural fairness — the advantage
 
